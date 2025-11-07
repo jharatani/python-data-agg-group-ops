@@ -1,3 +1,17 @@
-Metric,Value
-most_common_facility_type,Urgent Care
-most_common_region,South
+facility_type,encounter_type,North,South,West
+Hospital,Emergency,0.0,127.0,0.0
+Hospital,Inpatient,0.0,95.0,0.0
+Hospital,Lab,0.0,100.0,0.0
+Hospital,Office Visit,0.0,85.0,0.0
+Hospital,Outpatient Procedure,0.0,102.0,0.0
+Specialty Center,Emergency,0.0,236.0,182.0
+Specialty Center,Inpatient,0.0,210.0,191.0
+Specialty Center,Lab,0.0,211.0,180.0
+Specialty Center,Office Visit,0.0,175.0,200.0
+Specialty Center,Outpatient Procedure,0.0,194.0,193.0
+Urgent Care,Emergency,109.0,190.0,195.0
+Urgent Care,Inpatient,90.0,190.0,201.0
+Urgent Care,Lab,90.0,229.0,228.0
+Urgent Care,Office Visit,112.0,178.0,200.0
+Urgent Care,Outpatient Procedure,109.0,183.0,215.0
+Total,,510.0,2505.0,1985.0
