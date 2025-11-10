@@ -1,4 +1,5 @@
-Assignment 8 Question 1 Aggregation Report
+Assignment 8 - Question 1: Aggregation Report
+
 facility_name,avg_years_experience,total_years_experience,total_providers,total_service_charge,total_insurance_paid,sd_years_experience,normalized_years_experience,facility_total_encounter_charges
 Cardiology Specialty Center,20.137014314928425,8520,441,276658.83,222139.04,10.581438670904161,-0.8634945208398286,297283.06
 City General Hospital,19.5630081300813,9625,492,295508.13,236798.5,10.702137018258142,-0.05260707549537005,295508.13
